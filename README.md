@@ -6,9 +6,6 @@ I run the infrastructure behind AI agents that test mobile apps and websites: An
 
 [sydilsohan.com](https://sydilsohan.com/).
 
-
-Go, Kubernetes, AWS, GCP, Temporal, KEDA, Appium, adb, TypeScript, Python.
-
 ## Contact
 
 mdsohan383@gmail.com · [LinkedIn](https://www.linkedin.com/in/sydil-sohan)
