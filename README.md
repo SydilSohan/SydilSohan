@@ -1,7 +1,3 @@
-# Sydil Sohan (Md Sydil Ragib)
-
-Founding engineer at PieLabs, based in Dhaka.
-
 I build and run the infrastructure behind AI agents that test mobile apps and websites—Android emulator fleets, iOS simulators, browser fleets, and coding agents—along with the shared Go/TypeScript platforms our engineering team builds on.
 
 - **[Running Android emulators in the cloud without GPU nodes](https://sydilsohan.com/writing/android-emulators-in-kubernetes)** — KVM on CPU instances, `-gpu software`, S3-backed snapshots (~4 min → 7s boot), and Spot/on-demand queues.
